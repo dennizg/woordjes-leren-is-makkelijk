@@ -9,7 +9,7 @@ interface GameScreenProps {
     onRestart: () => void;
 }
 
-export function GameScreen({ vocabulary, onComplete, onRestart }: GameScreenProps) {
+export function GameScreen({ vocabulary, onComplete }: GameScreenProps) {
     const [currentIndex, setCurrentIndex] = useState(0);
     const [isFlipped, setIsFlipped] = useState(false);
     const [stats, setStats] = useState<GameStats>({ correct: 0, incorrect: 0, total: vocabulary.length });
