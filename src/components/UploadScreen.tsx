@@ -89,7 +89,7 @@ export function UploadScreen({ onUpload }: UploadScreenProps) {
                 className="text-center mb-12"
             >
                 <h1 className="text-6xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 mb-4 drop-shadow-lg">
-                    Woordjes Leren
+                    Woorden of Defenities Leren
                 </h1>
                 <p className="text-xl text-slate-400">
                     Upload je lijst en begin de reis.
